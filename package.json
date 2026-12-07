@@ -1,0 +1,50 @@
+{
+  "name": "readora-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "reconcile:stats": "node src/modules/stats/reconcileStats.js",
+    "seed:admin": "node src/modules/admin/seedAdmin.js",
+    "seed:demo": "node src/modules/admin/seedDemo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Readora Express + MongoDB modular monolith API",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "bullmq": "^6.7.12",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.1",
+    "pino": "^10.4.0",
+    "pino-http": "^11.0.0",
+    "readora-workspace": "file:..",
+    "socket.io": "^4.8.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "socket.io-client": "^4.8.4",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "ws": "^8.23.1",
+    "minimatch": "^11.0.10"
+  }
+}
